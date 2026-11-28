@@ -1,0 +1,83 @@
+html {
+  color-scheme: light;
+}
+body {
+  margin: 0;
+  color: #26231e;
+  background: #faf9f6;
+  font:
+    1rem/1.65 system-ui,
+    sans-serif;
+}
+header {
+  border-bottom: 1px solid #d9d1c6;
+  padding: 0.85rem clamp(1rem, 5vw, 3.5rem);
+}
+header a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 700;
+}
+main {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 5vw, 2rem) 3rem;
+}
+nav {
+  font-size: 0.9rem;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+h1 {
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  margin-bottom: 1rem;
+}
+h2 {
+  border-top: 1px solid #d9d1c6;
+  padding-top: 1rem;
+  margin-top: 2rem;
+  font-size: 1.7rem;
+}
+h3 {
+  font-size: 1.35rem;
+}
+dt {
+  font-weight: 700;
+}
+dd {
+  margin: 0 0 0.65rem;
+}
+li + li {
+  margin-top: 0.35rem;
+}
+pre {
+  padding: 1rem;
+  background: #f0ece4;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+a {
+  color: #794815;
+  text-underline-offset: 0.2em;
+}
+a:focus-visible {
+  outline: 2px solid #794815;
+  outline-offset: 4px;
+}
+.cta {
+  display: inline-block;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid currentColor;
+}
+.related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.5rem;
+}

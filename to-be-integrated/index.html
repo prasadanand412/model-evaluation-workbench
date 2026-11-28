@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<title>Block-print video background</title>
+<link href="./style.css" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <video id="source" data-src="../public/sakura-source.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <button id="play" class="play-fallback" type="button" hidden>Tap to play</button>
+  <script type="module">
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const { startBackground } = await import('../public/block-print.js');
+      const video = document.getElementById('source');
+      startBackground(document.getElementById('stage'), video, document.getElementById('play'), () => video.pause());
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# End-to-end test artifacts
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+test-results/
+blob-report/
+
+# Local configuration and credentials
+.env*
+!/.env.example
+.vercel/
+.netlify/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local working data and generated caches
+/data/
+/private/
+/local/
+*.csv
+!/tests/fixtures/run-a.csv
+!/tests/fixtures/run-b.csv
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+
+# Duplicate local copies of assets shipped in public/
+/Japanese Sakura.mp4
+/to-be-integrated/video.mp4
+/to-be-integrated/bundle.js
